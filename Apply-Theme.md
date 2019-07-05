@@ -1,5 +1,3 @@
-# Apply Theme
-
 To apply this CSS theme in your subreddit, simply copy the source code in `src/revuestarlight.css` to your subreddit CSS settings. 
 
 You may encounter errors as there are references to images that do not exist in your subreddit. Simply remove those references and replace them with your own. It is recommended that you use Visual Studio Code or your Text Editor of choice to edit the CSS then copy & paste them to your subreddit.
